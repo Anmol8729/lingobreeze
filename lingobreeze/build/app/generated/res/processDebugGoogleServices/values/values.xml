@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">874480581608</string>
+    <string name="google_api_key" translatable="false">AIzaSyCg1-9SY4cMAsc1or8d3MEmYQ1EKogQZEY</string>
+    <string name="google_app_id" translatable="false">1:874480581608:android:ea0e0ad710084c8f69825d</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCg1-9SY4cMAsc1or8d3MEmYQ1EKogQZEY</string>
+    <string name="google_storage_bucket" translatable="false">lingobreeze-b1de6.firebasestorage.app</string>
+    <string name="project_id" translatable="false">lingobreeze-b1de6</string>
+</resources>

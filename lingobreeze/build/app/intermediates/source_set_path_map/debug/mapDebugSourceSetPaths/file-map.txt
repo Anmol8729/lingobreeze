@@ -1,0 +1,37 @@
+com.example.flutter_app-lifecycle-livedata-2.7.0-0 C:\Users\Anmol\.gradle\caches\8.12\transforms\044ee1128a26f68d7fc573798576d7ab\transformed\lifecycle-livedata-2.7.0\res
+com.example.flutter_app-core-runtime-2.2.0-1 C:\Users\Anmol\.gradle\caches\8.12\transforms\092e92d589e321ea516fda9f075074cb\transformed\core-runtime-2.2.0\res
+com.example.flutter_app-jetified-tracing-1.2.0-2 C:\Users\Anmol\.gradle\caches\8.12\transforms\0f3348735c367b5dbb0ec87f20657807\transformed\jetified-tracing-1.2.0\res
+com.example.flutter_app-jetified-startup-runtime-1.1.1-3 C:\Users\Anmol\.gradle\caches\8.12\transforms\1074337571c7c584813ec22482ffdfa5\transformed\jetified-startup-runtime-1.1.1\res
+com.example.flutter_app-jetified-activity-1.8.1-4 C:\Users\Anmol\.gradle\caches\8.12\transforms\11ebece71f023bf66ab7c2b4265fb310\transformed\jetified-activity-1.8.1\res
+com.example.flutter_app-jetified-datastore-core-release-5 C:\Users\Anmol\.gradle\caches\8.12\transforms\12fccc0dcc9d93971d1857da914228fe\transformed\jetified-datastore-core-release\res
+com.example.flutter_app-jetified-play-services-basement-18.9.0-6 C:\Users\Anmol\.gradle\caches\8.12\transforms\17b6fd0cb0ea7fbfffd85ccf9e05a525\transformed\jetified-play-services-basement-18.9.0\res
+com.example.flutter_app-jetified-lifecycle-process-2.7.0-7 C:\Users\Anmol\.gradle\caches\8.12\transforms\18d89dc321932e5356bb4d58697516d3\transformed\jetified-lifecycle-process-2.7.0\res
+com.example.flutter_app-fragment-1.7.1-8 C:\Users\Anmol\.gradle\caches\8.12\transforms\2fbadf803540d4a0b3069f70e83ae847\transformed\fragment-1.7.1\res
+com.example.flutter_app-lifecycle-livedata-core-2.7.0-9 C:\Users\Anmol\.gradle\caches\8.12\transforms\2ffd5bf20cd5b27e5fa1457eff121349\transformed\lifecycle-livedata-core-2.7.0\res
+com.example.flutter_app-core-1.13.1-10 C:\Users\Anmol\.gradle\caches\8.12\transforms\302ad064f19ca0ec745bb70252bd293e\transformed\core-1.13.1\res
+com.example.flutter_app-jetified-play-services-base-18.9.0-11 C:\Users\Anmol\.gradle\caches\8.12\transforms\3bf642be6a8fe1cfaeed1f6d3858d753\transformed\jetified-play-services-base-18.9.0\res
+com.example.flutter_app-jetified-datastore-preferences-release-12 C:\Users\Anmol\.gradle\caches\8.12\transforms\4ad102cfadb6a2feef2aea590090e09c\transformed\jetified-datastore-preferences-release\res
+com.example.flutter_app-jetified-profileinstaller-1.3.1-13 C:\Users\Anmol\.gradle\caches\8.12\transforms\4da52ac8b7a6baacdc05c9061be15c5a\transformed\jetified-profileinstaller-1.3.1\res
+com.example.flutter_app-jetified-annotation-experimental-1.4.0-14 C:\Users\Anmol\.gradle\caches\8.12\transforms\5a88f4f3918847f8bc7ba973c6c18169\transformed\jetified-annotation-experimental-1.4.0\res
+com.example.flutter_app-jetified-firebase-common-22.1.0-15 C:\Users\Anmol\.gradle\caches\8.12\transforms\64f8a7be65db3ba655d355e79d8b9863\transformed\jetified-firebase-common-22.1.0\res
+com.example.flutter_app-jetified-core-1.0.0-16 C:\Users\Anmol\.gradle\caches\8.12\transforms\6bff2b1875a4c612e9f080a8eed7545d\transformed\jetified-core-1.0.0\res
+com.example.flutter_app-jetified-datastore-preferences-core-release-17 C:\Users\Anmol\.gradle\caches\8.12\transforms\6f4e92c94fd63bcf2dbc34d7adfff695\transformed\jetified-datastore-preferences-core-release\res
+com.example.flutter_app-jetified-core-ktx-1.13.1-18 C:\Users\Anmol\.gradle\caches\8.12\transforms\8068e24bc8fd79a1a66e1ffc5669a1ad\transformed\jetified-core-ktx-1.13.1\res
+com.example.flutter_app-lifecycle-runtime-2.7.0-19 C:\Users\Anmol\.gradle\caches\8.12\transforms\8d5a74a9f6b94228a1bad5ced2863f23\transformed\lifecycle-runtime-2.7.0\res
+com.example.flutter_app-jetified-window-1.2.0-20 C:\Users\Anmol\.gradle\caches\8.12\transforms\a4541627d3975259aa65364c3b3ad77e\transformed\jetified-window-1.2.0\res
+com.example.flutter_app-jetified-window-java-1.2.0-21 C:\Users\Anmol\.gradle\caches\8.12\transforms\b0c9b0b1451b6e849ecb4c43bb057b21\transformed\jetified-window-java-1.2.0\res
+com.example.flutter_app-lifecycle-viewmodel-2.7.0-22 C:\Users\Anmol\.gradle\caches\8.12\transforms\c567a694e2dbe8f819f745bbd7c4565f\transformed\lifecycle-viewmodel-2.7.0\res
+com.example.flutter_app-jetified-savedstate-1.2.1-23 C:\Users\Anmol\.gradle\caches\8.12\transforms\cae7d07981cc91512c12e94576da1652\transformed\jetified-savedstate-1.2.1\res
+com.example.flutter_app-jetified-lifecycle-livedata-core-ktx-2.7.0-24 C:\Users\Anmol\.gradle\caches\8.12\transforms\d6e9c4fd2c386c2fcd05254fd2b58c3e\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\res
+com.example.flutter_app-jetified-lifecycle-viewmodel-savedstate-2.7.0-25 C:\Users\Anmol\.gradle\caches\8.12\transforms\f19a95f55aaa7c44310cc5eb87dbf5d1\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\res
+com.example.flutter_app-jetified-datastore-release-26 C:\Users\Anmol\.gradle\caches\8.12\transforms\ff4723642304b2b35c9306cd1c6a925a\transformed\jetified-datastore-release\res
+com.example.flutter_app-pngs-27 D:\Desktop\New folder (3)\lingobreeze\build\app\generated\res\pngs\debug
+com.example.flutter_app-res-28 D:\Desktop\New folder (3)\lingobreeze\build\app\generated\res\processDebugGoogleServices
+com.example.flutter_app-resValues-29 D:\Desktop\New folder (3)\lingobreeze\build\app\generated\res\resValues\debug
+com.example.flutter_app-packageDebugResources-30 D:\Desktop\New folder (3)\lingobreeze\build\app\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.flutter_app-packageDebugResources-31 D:\Desktop\New folder (3)\lingobreeze\build\app\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.flutter_app-debug-32 D:\Desktop\New folder (3)\lingobreeze\build\app\intermediates\merged_res\debug\mergeDebugResources
+com.example.flutter_app-debug-33 D:\Desktop\New folder (3)\lingobreeze\build\cloud_firestore\intermediates\packaged_res\debug\packageDebugResources
+com.example.flutter_app-debug-34 D:\Desktop\New folder (3)\lingobreeze\build\firebase_core\intermediates\packaged_res\debug\packageDebugResources
+com.example.flutter_app-debug-35 D:\Desktop\New folder (3)\lingobreeze\flutter_app\android\app\src\debug\res
+com.example.flutter_app-main-36 D:\Desktop\New folder (3)\lingobreeze\flutter_app\android\app\src\main\res
